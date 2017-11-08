@@ -5,13 +5,24 @@
 The place to start out in any case is the [README file](https://github.com/Paratii-Video/paratii-player/blob/master/README.md)
 
 
+## Modals
+
+Usage:
+
+    import { showModal, hideModal } from '/imports/lib/utils.js'
+    showModal('showSeed') // will open the 'showSeed' modal 
+    showModal('createNewWallet', {backdrop: 'static'}) // will open createNewWallet with the given options
+    hideModal() // will hide any open modal
+
+
 
 ## Warnings and alerts
 
 - To call global alerts use the `import { globalAlert } from '/imports/lib/utils.js'`.
 - To call alerts inside the modal use the `import { modalAlert } from '/imports/lib/utils.js'`.
 
-### styles(@pedrocasa feel free to change the colors)
+### styles
+
 - `globalAlert/modalAlert('<strong>Your message here</strong>. Some text in here')`
 ![image](https://user-images.githubusercontent.com/320157/32523750-dd64e61c-c403-11e7-8861-359a443acdb4.png)
 
