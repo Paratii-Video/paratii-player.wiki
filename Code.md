@@ -1,8 +1,12 @@
 # Some documentation for developers
 
-## Warnings
+**The idea is that these pages will contain useful information for developers on the Paratii player. At the moment, it is  just a start.**
 
-@jellegerbrandy @eliawk @geckoslair I pushed, to [frontend branch](https://github.com/paratii-Video/paratii-player/tree/frontend), the alert component that @eliawk, @pedrocasa and I developed.
+The place to start out in any case is the [README file](https://github.com/Paratii-Video/paratii-player/blob/master/README.md)
+
+
+
+## Warnings and alerts
 
 - To call global alerts use the `import { globalAlert } from '/imports/lib/utils.js'`.
 - To call alerts inside the modal use the `import { modalAlert } from '/imports/lib/utils.js'`.
