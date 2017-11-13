@@ -18,21 +18,24 @@ Usage:
 
 ## Warnings and alerts
 
-- To call global alerts use the `import { globalAlert } from '/imports/lib/utils.js'`.
-- To call alerts inside the modal use the `import { modalAlert } from '/imports/lib/utils.js'`.
+- To **open** global alerts use the `import { showGlobalAlert } from '/imports/lib/utils.js'`.
+- To **hide** global alerts use the `import { hideGlobalAlert } from '/imports/lib/utils.js'`.
+- To **open** alerts inside the modal use the `import { showModalAlert } from '/imports/lib/utils.js'`.
+- To **hide** alerts inside the modal use the `import { hideModalAlert } from '/imports/lib/utils.js'`.
+
 
 ### styles
 
-- `globalAlert/modalAlert('<strong>Your message here</strong>. Some text in here')`
+- `showGlobalAlert/showModalAlert('<strong>Your message here</strong>. Some text in here')`
 ![image](https://user-images.githubusercontent.com/320157/32523750-dd64e61c-c403-11e7-8861-359a443acdb4.png)
 
-- `globalAlert/modalAlert('<strong>Your message here</strong>. Some text in here', 'success')`
+- `showGlobalAlert/showModalAlert('<strong>Your message here</strong>. Some text in here', 'success')`
 ![image](https://user-images.githubusercontent.com/320157/32523837-3a861e4c-c404-11e7-8fdd-d064b28182a9.png)
 
-- `globalAlert/modalAlert('<strong>Your message here</strong>. Some text in here', 'warning')` 
+- `showGlobalAlert/showModalAlert('<strong>Your message here</strong>. Some text in here', 'warning')` 
 ![image](https://user-images.githubusercontent.com/320157/32523899-805d1786-c404-11e7-9ef3-488d6aa3981c.png)
 
-- `globalAlert/modalAlert('<strong>Your message here</strong>. Some text in here', 'error')`
+- `showGlobalAlert/showModalAlert('<strong>Your message here</strong>. Some text in here', 'error')`
 ![image](https://user-images.githubusercontent.com/320157/32523951-b38b0b54-c404-11e7-82ea-12ed64466af0.png)
 
 
