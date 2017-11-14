@@ -14,10 +14,12 @@ Mirror playlist.
 
 # Use case 1: Casual user Maria uploads a single movie from her phone.
 
-**Trigger**: Maria sees an ad somewhere, or gets a direct recommendation, and wants an easy way to try Paratii.
+Maria sees an ad somewhere, or gets a direct recommendation, and wants an easy way to try Paratii.
+
+## steps
 
 * Maria clicks on the ad, which brings her to an URL for uploading
-* "finds her way" <-- This is exactly what we need to define :-)
+* "finds her way" <-- This is exactly what we need to define - is there a link "upload a file from your phone?"
 *  fetches file from her phone media library]
 * file is uploaded on a shitty connection, takes some time (here we can present useful info as text too @jellegerbrandy) to finish this, 
 * when the file is done uploading, she gets a URL for her video. [*what happens if she gets tired of waiting?*]
