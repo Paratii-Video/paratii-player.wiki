@@ -35,7 +35,8 @@ Basic flow:
 * Bob records something from camera [*meaning "phone"??]
 * and upload it [*how?*]
 
-or even record from camera directly into the uploader [<-- what does that mean?] [I would imagine this means you record the video within the context of Paratii so that when recording is finished you already have selected the video to upload; as opposed to recording on you native video app and then navigating to Paratii and selecting the video from your file library - @bent0b0x]
+or even record from camera directly into the uploader [<-- what does that mean?]
+_I would imagine this means you record the video within the context of Paratii so that when recording is finished you already have selected the video to upload; as opposed to recording on you native video app and then navigating to Paratii and selecting the video from your file library - @bent0b0x_
 
 # I'm watching a conference where a friend of mine is going to speak next. I want to film a part of it, upload and share, and incentivise people to share it further
 
