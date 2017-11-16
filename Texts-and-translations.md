@@ -1,3 +1,5 @@
+We are using https://atmospherejs.com/tap/i18n for internationalization.
+
 All texts in the templates should be marked for translation, i.e. they should be like this:
 
     {{_ "Click on this button" }}
