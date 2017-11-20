@@ -5,6 +5,11 @@ All texts in the templates should be marked for translation, i.e. they should be
     {{_ "Click on this button" }}
     {{_ "button-text-on-foo-form" }}
 
+If you want to escape some `HTML` in the string you just need to use **three** parenthesis
+```
+{{{_ "text-with-html-inside" }}}`
+```
+
 While in the `.js` files you can use: 
 
     _("text-to-translate")
