@@ -1,5 +1,7 @@
 We are using https://atmospherejs.com/tap/i18n for internationalization.
 
+## Blaze
+
 All texts in the templates should be marked for translation, i.e. they should be like this:
 
     {{_ "Click on this button" }}
@@ -9,6 +11,8 @@ If you want to escape some `HTML` in the string you just need to use **three** p
 ```
 {{{_ "text-with-html-inside" }}}`
 ```
+
+## Javascript
 
 While in the `.js` files you can use: 
 
