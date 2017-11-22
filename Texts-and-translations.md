@@ -1,5 +1,15 @@
 We are using https://atmospherejs.com/tap/i18n for internationalization.
 
+## Terminologie
+:
+
+| Used Now  | Preferred choice |
+| ------------- | ------------- |
+| "Sign up" , "Register" | "register"|
+| "Sign in" , "Log in" | Log in |
+| keystore, wallet | wallet |
+
+
 ## Blaze
 
 All texts in the templates should be marked for translation, i.e. they should be like this:
