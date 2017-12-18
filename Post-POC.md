@@ -9,7 +9,12 @@
    - can play a given video
    - discovery is limited to 6 suggestions (no playlists, no search - these will be on the web site)
    - it has a wallet, but the wallet is handled mostly transparently (no transaction history, no sending, we show only total values - any complex operations --> site)
-   - it will need some UI to show errors and resolve errors ("wallet found", "you got no money", "no ipfs peers found"). _Perhaps_ also log in functions)
+   - it will need some UI modals to show errors and resolve errors ("wallet found", "you got no money", "no ipfs peers found"). 
+   - A user needs to be able to log in, log out
+   - Perhaps also account creation stuff
+   - Perhaps also "buy Video" functionality
+
+[More detailed specs](player-specs)
 
  - [Paratii Web site](). Will
    - discovery
